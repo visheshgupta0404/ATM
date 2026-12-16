@@ -2,6 +2,10 @@
 
 A browser-based JavaScript learning demo for deposits and withdrawals. The account balance stays private in a closure and is stored as integer paise so decimal transactions remain exact.
 
+**[▶ Try it live](https://visheshgupta0404.github.io/ATM---Simulator/)**
+
+![Screenshot](docs/screenshot.png)
+
 ## Try it
 
 Open `index.html`, or serve the directory using `python -m http.server 8000` and visit http://localhost:8000. Start with ₹10,000 in demo funds, enter an amount, then choose **Deposit** or **Withdraw**. Enter also submits the focused form.
